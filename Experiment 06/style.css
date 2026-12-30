@@ -1,0 +1,113 @@
+ /*reset*/
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+/*layout*/
+body {background-color: #f7f8fb; color: #111; padding: 20px;}
+
+/*header*/
+.site-header {
+    background-color: #000;
+    color: #fff;
+    padding: 12px;
+    display: block;
+    text-align: center;
+    margin-bottom: 18px;
+}
+
+/*container*/
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/*product card*/
+.product-card {
+    background-color: #fff;
+    padding: 12px;
+    border-radius: 6px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    width: 100%;
+    height: auto;
+}
+
+/*product image*/
+.product-image {
+    width: 100%;
+    height: 500px;
+    object-fit: cover;
+    border-radius: 6px;
+    display: block;
+    margin-bottom: 10px;
+    border: 1px solid #ddd;
+}
+
+/*product title*/
+.product-title {
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 6px;
+}
+
+/*product description*/
+.product-desc {
+    font-size: 14px;
+    color: #444;
+    margin-bottom: 12px;
+}
+
+/*price row*/
+.price{
+    font-weight: 700;
+    color: #0b6b3a;
+    margin-right: 8px;
+    display: inline;
+}
+
+.old-price {
+    font-weight: 700;
+    color: #888;
+    text-decoration: line-through;
+    display: inline;
+}   
+
+/*add to cart button*/
+.add-to-cart {
+    background: #0066cc;
+    color: #fff;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 14px;
+    margin-top: 12px;
+}
+
+/*Responsive design*/
+@media (max-width: 600px) {
+    .product-image {height: 60px;}
+}
+
+@media print {
+    .add-to-cart {
+        background-color: #0066cc !important;
+        color: #ffffff !important;
+        border: none !important;
+        -webkit-print-color-adjust: exact !important;
+        print-color-adjust: exact !important;
+    }
+}
+
+@media print {
+    .site-header {
+        background-color: #000 !important;
+        color: #fff !important;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+    }
+}
